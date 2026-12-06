@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms abb_industrial_bus_reentrancy_blocked
+#print axioms abb_industrial_bus_underpaid_rejected
+#print axioms abb_industrial_bus_zero_owner_rejected
+#print axioms abb_industrial_bus_mint_preserves_cap
+#print axioms abb_industrial_bus_mint_conserves_supply_diff
+end LeanVerify
